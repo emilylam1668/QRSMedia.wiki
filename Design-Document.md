@@ -19,7 +19,7 @@ Users will open the app and enter their social media usernames and links. Users 
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
--UsernameCell subclass of UITableViewCell to display social media options
+-UserDisplayCell subclass of UITableViewCell to display social media options
 ​
 ## Controllers
 [What controllers will we need? What will they do?]
