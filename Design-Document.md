@@ -19,17 +19,17 @@ Users will open the app and enter their social media usernames and links. Users 
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
--UserDisplayCell subclass of UITableViewCell to display social media options
+- UserDisplayCell subclass of UITableViewCell to display social media options
 ​
 ## Controllers
 [What controllers will we need? What will they do?]
--ViewController to display the 
--QRViewController  
+- ViewController to display the 
+- QRViewController  
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
--QR Code API: https://github.com/aschuch/QRCode 
--QR Code Reader: https://github.com/yannickl/QRCodeReader.swift 
+- QR Code API: https://github.com/aschuch/QRCode 
+- QR Code Reader: https://github.com/yannickl/QRCodeReader.swift 
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
