@@ -37,7 +37,7 @@ Users will open the app and enter their social media usernames and links. Users 
 - Create all the buttons/labels needed on storyboards and make outlets 
    - SocialMediaInfoController
    - EnteringDataController
-   - SocialMediaInfoController
+   - QRViewController
 - Create custom username cell
 ​
 ## Week 5 - Finish Features
