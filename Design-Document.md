@@ -35,9 +35,9 @@ Users will open the app and enter their social media usernames and links. Users 
 - Set up Storyboard
 - Set up controllers
 - Create all the buttons/labels needed on storyboards and make outlets 
-	- SocialMediaInfoController
-- EnteringDataController
-- SocialMediaInfoController
+   - SocialMediaInfoController
+   - EnteringDataController
+   - SocialMediaInfoController
 - Create custom username cell
 ​
 ## Week 5 - Finish Features
