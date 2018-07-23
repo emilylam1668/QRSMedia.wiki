@@ -10,12 +10,12 @@ Users will open the app and enter their social media usernames and links. Users 
 # Technical
 ## Models
 [What data are we dealing with? What classes will we create for that data?]
--Core Data for the QR Code
--”social media company name”Logo: UIImage
--screenShotImage: UIImage
--title: String
--username: String
--createQRCode: UIButton
+- Core Data for the QR Code
+- ”social media company name”Logo: UIImage
+- screenShotImage: UIImage
+- title: String
+- username: String
+- createQRCode: UIButton
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
