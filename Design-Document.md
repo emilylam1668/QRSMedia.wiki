@@ -27,7 +27,7 @@ Users will open the app and enter their social media usernames and links. Users 
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
-- QR Code API: https://github.com/aschuch/QRCode 
+- QR Code Library/Framework: https://github.com/aschuch/QRCode 
 - QR Code Reader: https://github.com/yannickl/QRCodeReader.swift 
 ​
 # Weekly Milestone
